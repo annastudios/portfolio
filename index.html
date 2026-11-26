@@ -289,6 +289,25 @@
     </div>
   </section>
 
+  <section class="opensource" id="open-source">
+    <p class="eyebrow reveal">Open Source</p>
+    <h2 class="reveal">Fixes merged upstream</h2>
+    <div class="os-grid">
+      <article class="bento-tile os-card reveal">
+        <div class="os-head">
+          <h3>Bloomberg · causal-ts</h3>
+          <span class="os-badge">2 PRs merged</span>
+        </div>
+        <p class="timeline-context">Bloomberg's open-source Python library for causal discovery in time series.</p>
+        <ul class="timeline-list">
+          <li><a class="os-pr" href="https://github.com/bloomberg/causal-ts/pull/154" target="_blank" rel="noopener">#154</a> The Fisher-Z test returned <strong>NaN p-values</strong> on a constant column, so results depended on how each algorithm compared against its threshold. It now returns p = 1, matching the library's other tests; validated against the full 2,400+ test suite.</li>
+          <li><a class="os-pr" href="https://github.com/bloomberg/causal-ts/pull/171" target="_blank" rel="noopener">#171</a> Graph evaluation <strong>silently truncated</strong> edge scores between 0 and 1 to "no edge". Non-binary graphs now raise a clear error that suggests thresholding first.</li>
+        </ul>
+        <p class="os-tech">Python · NumPy · pytest</p>
+      </article>
+    </div>
+  </section>
+
   <section class="skills" id="skills">
     <p class="eyebrow reveal">Skills</p>
     <h2 class="reveal">What I work with</h2>

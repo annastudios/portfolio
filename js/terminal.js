@@ -34,6 +34,7 @@ const commands = {
       '  <span class="term-cmd">skills</span>    stack and tools\n' +
       '  <span class="term-cmd">experience</span> where I\'ve worked\n' +
       '  <span class="term-cmd">projects</span>  what I\'ve built\n' +
+      '  <span class="term-cmd">opensource</span> fixes merged upstream\n' +
       '  <span class="term-cmd">resume</span>    open my résumé\n' +
       '  <span class="term-cmd">contact</span>   how to reach me\n' +
       '  <span class="term-cmd">joke</span>      a (debatably) funny one\n' +
@@ -66,6 +67,14 @@ const commands = {
       '<a href="https://github.com/annastudios/lantern-journal" target="_blank" rel="noopener">lantern/</a>     private journal: magic links, RLS, Next.js + Supabase\n' +
       '<a href="https://github.com/annastudios/Algo-Sonic" target="_blank" rel="noopener">algo-sonic/</a>  hear 8 sorting and searching algorithms\n' +
       'Details: <a href="#projects">#projects</a>'
+    );
+  },
+  opensource() {
+    printLine(
+      'bloomberg/causal-ts (2 merged)\n' +
+      '  <a href="https://github.com/bloomberg/causal-ts/pull/154" target="_blank" rel="noopener">#154</a> fisherz: p = 1 instead of NaN on constant columns\n' +
+      '  <a href="https://github.com/bloomberg/causal-ts/pull/171" target="_blank" rel="noopener">#171</a> evaluate_graph: reject non-binary graphs instead of truncating\n' +
+      'More: <a href="#open-source">#open-source</a>'
     );
   },
   resume() {
