@@ -71,9 +71,10 @@ const commands = {
   },
   opensource() {
     printLine(
-      'bloomberg/causal-ts (2 merged)\n' +
+      'bloomberg/causal-ts (3 merged)\n' +
       '  <a href="https://github.com/bloomberg/causal-ts/pull/154" target="_blank" rel="noopener">#154</a> fisherz: p = 1 instead of NaN on constant columns\n' +
       '  <a href="https://github.com/bloomberg/causal-ts/pull/171" target="_blank" rel="noopener">#171</a> evaluate_graph: reject non-binary graphs instead of truncating\n' +
+      '  <a href="https://github.com/bloomberg/causal-ts/pull/235" target="_blank" rel="noopener">#235</a> CI tests: warn on misspelled options, with did-you-mean suggestions\n' +
       'More: <a href="#open-source">#open-source</a>'
     );
   },
